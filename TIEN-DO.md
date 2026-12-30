@@ -20,4 +20,5 @@
 
 Cỏ 3D, lau sậy, cây, thác trái, hậu cảnh khóa theo ảnh, thuyền, hai cầu và thử nhân vật, cần, phao trong UE5. Giữ cơ chế theo [phạm vi](Quy-trinh-Happy-Game.md) và [chuẩn mỹ thuật](Phong-cach-Happy-Game.md). Không mở rộng hồ hay thêm hoạt động.
 
-Bản lưu cục bộ trung gian, ZIP trùng, môi trường test và concept đảo cũ không thuộc bản Git. Dùng file chính sau khi kéo LFS. Không chạy lại các script tạo cảnh để mở dự án.
+Bản lưu cục bộ trung gian, ZIP ngoài thư mục [sáu bộ gốc](ArtSource/Originals/PolyHaven), môi trường test và concept đảo cũ không thuộc bản Git. Dùng file chính sau khi kéo LFS. Không chạy lại các script tạo cảnh để mở dự án.
+

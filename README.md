@@ -28,3 +28,7 @@ blender -b ArtSource/Blender/HappyGame_FishingLake.blend --python-exit-code 1 -P
 Đọc kết quả kiểm tra kể cả khi lệnh trả về 0. Chọn lần lượt camera Master và TPS west/east trong Blender để render đối chiếu, sau đó trả camera về Master. Các script tạo cảnh khác là lịch sử từng bước, có thể ghi đè file và phụ thuộc bản sao tạm ngoài Git.
 
 [Bản Web thử nghiệm](HappyGame-Web/README.md) có địa hình riêng. Thay đổi trong Blender chưa đồng bộ sang Web hoặc UE5.
+
+## Sáu bộ tài nguyên 4K gốc
+
+[Thư mục ZIP Poly Haven](ArtSource/Originals/PolyHaven) chứa Leafy Grass, Forest Sand 01, Mud Forest, Rock Face 01, Rock Face 02 và Rock Moss Set 01. Kiểm tra bản tải bằng [SHA256SUMS](ArtSource/Originals/PolyHaven/SHA256SUMS). Blender dùng các tệp đã giải nén trong ArtSource/Textures và ArtSource/Models, nên chỉ cần giải nén ZIP khi khôi phục nguồn.
