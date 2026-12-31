@@ -1,0 +1,44 @@
+{
+  "TallGrass_V3": {
+    "faces": 47209,
+    "matching_uv": 47209,
+    "percent": 100.0,
+    "leaf_components": 2513,
+    "above_ground": 0
+  },
+  "TallGrass_V4": {
+    "faces": 42769,
+    "matching_uv": 42769,
+    "percent": 100.0,
+    "leaf_components": 2360,
+    "above_ground": 0
+  },
+  "Sedge_V3": {
+    "faces": 62638,
+    "matching_uv": 62638,
+    "percent": 100.0,
+    "leaf_components": 3285,
+    "above_ground": 0
+  },
+  "Sedge_V4": {
+    "faces": 49573,
+    "matching_uv": 49573,
+    "percent": 100.0,
+    "leaf_components": 2754,
+    "above_ground": 0
+  },
+  "Cattail_V3": {
+    "faces": 28878,
+    "matching_uv": 28878,
+    "percent": 100.0,
+    "leaf_components": 1520,
+    "above_ground": 0
+  },
+  "Cattail_V4": {
+    "faces": 25184,
+    "matching_uv": 25184,
+    "percent": 100.0,
+    "leaf_components": 1390,
+    "above_ground": 0
+  }
+}

@@ -1,0 +1,85 @@
+import bpy as b, numpy as np,math,os,json
+from pathlib import Path
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+D=Path(__file__).resolve().parent
+s=b.context.scene
+land=next(o for o in s.objects if o.name.startswith('Shore'))
+deps=b.context.evaluated_depsgraph_get()
+me=land.evaluated_get(deps).data
+v=np.empty((157290,3),'f');me.vertices.foreach_get('co',v.ravel())
+x,y,z=v.T.reshape(3,490,321)
+def attr(n):
+ a=np.empty(156480,'f');land.data.attributes[n].data.foreach_get('value',a.ravel());return a
+den,wet,exc,reed=map(attr,['Grass_Density','Grass_Moisture','Grass_Exclusion','Reed_Suitability'])
+slope=np.degrees(np.arctan(np.hypot(*np.gradient(z,.2))))
+from collections import defaultdict,Counter
+from mathutils import Quaternion
+from math import sin,cos,pi,floor
+P=D.parent/'Previews'/'MarshV4';P.mkdir(exist_ok=True)
+old=next(c for c in b.data.collections if c.name.startswith("02 | Marsh"))
+assert old.hide_render and old.hide_viewport and len(old.objects)==15
+tree=BVHTree.FromObject(land,deps)
+water=next(o for o in s.objects if o.name.startswith('Lake |'))
+winv=water.matrix_world.inverted();wtree=BVHTree.FromObject(water,deps)
+def flooded(u,w):
+ p=wtree.ray_cast(winv@Vector((u,w,10)),(0,0,-1))[0]
+ return p is not None and abs((water.matrix_world@p).z)<.03
+# Index by world XY and share original BVHs across linked rocks.
+bins=defaultdict(list);cache={}
+for o in s.objects:
+ if not o.name.startswith('rock_'):continue
+ ev=o.evaluated_get(deps);mat=o.matrix_world
+ bounds=np.array([mat@Vector(c) for c in ev.bound_box])
+ (a,c,l),(r,t,h)=bounds.min(0),bounds.max(0)
+ key=o.name if len(o.modifiers) else o.data.name
+ if key not in cache:cache[key]=BVHTree.FromObject(o,deps)
+ inv=mat.inverted()
+ data=(a,c,r,t,h,inv,inv.to_3x3()@Vector((0,0,-1)),cache[key])
+ for i in range(floor(a),floor(r)+1):
+  for j in range(floor(c),floor(t)+1):bins[i,j].append(data)
+def blocked(u,w,h):
+ for a,c,r,t,top,inv,down,bvh in bins.get((floor(u),floor(w)),()):
+  if top<h or not (a<=u<=r and c<=w<=t):continue
+  if bvh.ray_cast(inv@Vector((u,w,16)),down,down.length*(16-h))[0] is not None:return True
+ return False
+def reserve(u,w):
+ return (8.45<w<20.5 and -6.92<u<7.25) or (-1.2<w<=8.45 and abs(u)<1.0+.27*w) or (abs(u)<1.3 and -1.7<w<2.2)
+
+from mathutils import Euler
+a=Counter()
+for o in s.objects:
+ if not o.name.startswith('V4 • '):continue
+ src=next(n for n in o.modifiers[0].node_group.nodes if n.type=='OBJECT_INFO').inputs['Object'].default_value
+ assert src.name in o.name and not o.hide_render
+ ref=src.data
+ # identify lower root of each connected leaf using material slots
+ adj={}
+ for f in ref.polygons:
+  if f.material_index>4:continue
+  p,*rest=f.vertices
+  for q in rest:
+   adj.setdefault(p,set()).add(q);adj.setdefault(q,set()).add(p)
+ roots=[]
+ while adj:
+  queue=[next(iter(adj))]
+  for j in queue:
+   if j in adj:queue.extend(adj.pop(j))
+  low=min((ref.vertices[i].co.copy() for i in queue),key=lambda v:v.z)
+  if low.z<.02:roots.append(low)
+ rot=o.data.attributes['Rotation'].data;scale=o.data.attributes['Scale'].data
+ for i,vv in enumerate(o.data.vertices):
+  p=vv.co
+  a[src.name.split('_')[0]]+=1
+  if reserve(p.x,p.y):a['path']+=1
+  if blocked(p.x,p.y,p.z):a['rockCenter']+=1
+  mat=Euler(rot[i].vector).to_matrix()*scale[i].vector.x
+  for root in roots:
+   u,w,h=p+mat@root
+   g=tree.ray_cast((u,w,16),(0,0,-1))[0].z
+   a['rootSamples']+=1
+   if h-g>.001:a['air1mm']+=1
+   if h-g>.01:a['air1cm']+=1
+   if blocked(u,w,g-.002):a['rockRoot']+=1
+print('AUDIT',a,flush=True)
+(P/'roots.json').write_text(json.dumps(a,indent=2))

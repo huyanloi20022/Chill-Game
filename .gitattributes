@@ -1,8 +1,10 @@
 *.blend filter=lfs diff=lfs merge=lfs -text
-*.glb filter=lfs diff=lfs merge=lfs -text
 *.npy filter=lfs diff=lfs merge=lfs -text
 *.exr filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
 ArtSource/Textures/**/*.png filter=lfs diff=lfs merge=lfs -text
 ArtSource/Concepts/*.png filter=lfs diff=lfs merge=lfs -text
 ArtSource/Originals/PolyHaven/*_4k.blend.zip filter=lfs diff=lfs merge=lfs -text
+ArtSource/Originals/HappyGame/*_4k.blend.zip filter=lfs diff=lfs merge=lfs -text
+ArtSource/Models/**/*.png filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text

@@ -19,6 +19,7 @@ Thumbs.db
 /ArtSource/Previews/Orbit_preview.png
 /ArtSource/Previews/*_compare.svg
 /ArtSource/Previews/FishingLake.png
-/HappyGame-Web/node_modules/
-/HappyGame-Web/test-profile/
 !/ArtSource/Originals/PolyHaven/*_4k.blend.zip
+!/ArtSource/Originals/HappyGame/*_4k.blend.zip
+/ArtSource/MarshStudio/**/*.html
+/ArtSource/MarshStudio/**/*.cjs

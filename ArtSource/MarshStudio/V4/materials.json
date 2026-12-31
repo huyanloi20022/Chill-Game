@@ -1,0 +1,26 @@
+{
+  "TallGrassV3": {
+    "dry_material_area_percent": 5.4,
+    "dry_max_height_m": 0.753
+  },
+  "TallGrassV4": {
+    "dry_material_area_percent": 3.47,
+    "dry_max_height_m": 0.608
+  },
+  "SedgeV3": {
+    "dry_material_area_percent": 6.07,
+    "dry_max_height_m": 0.676
+  },
+  "SedgeV4": {
+    "dry_material_area_percent": 5.54,
+    "dry_max_height_m": 0.483
+  },
+  "CattailV3": {
+    "dry_material_area_percent": 5.94,
+    "dry_max_height_m": 1.014
+  },
+  "CattailV4": {
+    "dry_material_area_percent": 3.27,
+    "dry_max_height_m": 0.95
+  }
+}

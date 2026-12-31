@@ -1,5 +1,5 @@
 STT,Giai đoạn,Mã nhóm,Tài nguyên,Tiêu chí kiểm tra,Trạng thái
 1,Giữ nguyên,FRAME,Khung hồ và bến câu,Khớp ảnh gốc và thoáng vùng phao,Chưa kiểm chứng
-2,Giữ nguyên,BG,Hậu cảnh khoanh đen,Khóa bố cục và không mở rộng,Chưa kiểm chứng
+2,Mở rộng,BG,Bờ xa 3D,Giữ bố cục từ Master và xem được 360° để tương tác về sau,Đã phân vùng thực vật
 3,Bổ sung,FALL,Thác bên trái,Đổ từ vách đá xuống hồ và không có thượng nguồn,Chưa kiểm chứng
 4,Bổ sung,BANK,Gò đất bên phải nối sau camera,Che kín tầm nhìn và dừng tại gò,Chưa kiểm chứng

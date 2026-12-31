@@ -70,4 +70,3 @@ for j in range(4):
  bm.free();flush('Schist'+str(j),j*1.6,-6)
 bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(D/'LakeNature.blend'))
-bpy.ops.export_scene.gltf(filepath=str(D.parent/'Exports'/'LakeNature.glb'),export_format='GLB',export_yup=True)

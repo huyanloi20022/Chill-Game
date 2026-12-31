@@ -1,0 +1,227 @@
+{
+  "TallGrass_Young_LOD0": [
+    8037,
+    0.651,
+    0
+  ],
+  "TallGrass_Young_LOD1": [
+    5046,
+    0.651,
+    0
+  ],
+  "TallGrass_Young_LOD2": [
+    2837,
+    0.651,
+    0
+  ],
+  "TallGrass_Mature_LOD0": [
+    11581,
+    0.967,
+    0
+  ],
+  "TallGrass_Mature_LOD1": [
+    7171,
+    0.967,
+    0
+  ],
+  "TallGrass_Mature_LOD2": [
+    4620,
+    0.967,
+    0
+  ],
+  "TallGrass_Late_LOD0": [
+    12182,
+    0.879,
+    0
+  ],
+  "TallGrass_Late_LOD1": [
+    7339,
+    0.879,
+    0
+  ],
+  "TallGrass_Late_LOD2": [
+    4738,
+    0.879,
+    0
+  ],
+  "TallGrass_Bank_LOD0": [
+    9166,
+    0.764,
+    0
+  ],
+  "TallGrass_Bank_LOD1": [
+    5744,
+    0.764,
+    0
+  ],
+  "TallGrass_Bank_LOD2": [
+    3854,
+    0.764,
+    0
+  ],
+  "TallGrass_Wild_LOD0": [
+    11452,
+    0.94,
+    0
+  ],
+  "TallGrass_Wild_LOD1": [
+    7346,
+    0.94,
+    0
+  ],
+  "TallGrass_Wild_LOD2": [
+    4305,
+    0.94,
+    0
+  ],
+  "Sedge_Young_LOD0": [
+    8753,
+    0.51,
+    0
+  ],
+  "Sedge_Young_LOD1": [
+    5487,
+    0.51,
+    0
+  ],
+  "Sedge_Young_LOD2": [
+    3510,
+    0.51,
+    0
+  ],
+  "Sedge_Mature_LOD0": [
+    10020,
+    0.674,
+    0
+  ],
+  "Sedge_Mature_LOD1": [
+    6336,
+    0.674,
+    0
+  ],
+  "Sedge_Mature_LOD2": [
+    3324,
+    0.674,
+    0
+  ],
+  "Sedge_Late_LOD0": [
+    9818,
+    0.611,
+    0
+  ],
+  "Sedge_Late_LOD1": [
+    6169,
+    0.611,
+    0
+  ],
+  "Sedge_Late_LOD2": [
+    3481,
+    0.611,
+    0
+  ],
+  "Sedge_Bank_LOD0": [
+    9010,
+    0.549,
+    0
+  ],
+  "Sedge_Bank_LOD1": [
+    5894,
+    0.549,
+    0
+  ],
+  "Sedge_Bank_LOD2": [
+    3244,
+    0.549,
+    0
+  ],
+  "Sedge_Wild_LOD0": [
+    10514,
+    0.648,
+    0
+  ],
+  "Sedge_Wild_LOD1": [
+    6898,
+    0.648,
+    0
+  ],
+  "Sedge_Wild_LOD2": [
+    3869,
+    0.648,
+    0
+  ],
+  "Cattail_Young_LOD0": [
+    7757,
+    1.174,
+    0
+  ],
+  "Cattail_Young_LOD1": [
+    3651,
+    1.174,
+    0
+  ],
+  "Cattail_Young_LOD2": [
+    2130,
+    1.174,
+    0
+  ],
+  "Cattail_Mature_LOD0": [
+    15981,
+    1.515,
+    0
+  ],
+  "Cattail_Mature_LOD1": [
+    5065,
+    1.515,
+    0
+  ],
+  "Cattail_Mature_LOD2": [
+    2614,
+    1.515,
+    0
+  ],
+  "Cattail_Late_LOD0": [
+    11865,
+    1.394,
+    0
+  ],
+  "Cattail_Late_LOD1": [
+    4091,
+    1.394,
+    0
+  ],
+  "Cattail_Late_LOD2": [
+    2359,
+    1.394,
+    0
+  ],
+  "Cattail_Bank_LOD0": [
+    11753,
+    1.234,
+    0
+  ],
+  "Cattail_Bank_LOD1": [
+    4335,
+    1.234,
+    0
+  ],
+  "Cattail_Bank_LOD2": [
+    2398,
+    1.234,
+    0
+  ],
+  "Cattail_Wild_LOD0": [
+    19870,
+    1.474,
+    0
+  ],
+  "Cattail_Wild_LOD1": [
+    6135,
+    1.474,
+    0
+  ],
+  "Cattail_Wild_LOD2": [
+    3246,
+    1.474,
+    0
+  ]
+}
